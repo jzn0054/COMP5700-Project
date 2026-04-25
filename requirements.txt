@@ -1,0 +1,8 @@
+transformers==4.50.0
+torch
+PyPDF2
+PyYAML
+pandas
+pytest
+huggingface_hub
+pyinstaller

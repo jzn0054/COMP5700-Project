@@ -1,0 +1,8 @@
+FilePath,Severity,Control name,Failed resources,All Resources,Compliance score
+task3_outputs\kubescape_results.json,High,Applications credentials in configuration files,0,0,92.028984
+task3_outputs\kubescape_results.json,Medium,Non-root containers,0,0,1.5584415
+task3_outputs\kubescape_results.json,Low,Immutable container filesystem,0,0,21.038961
+task3_outputs\kubescape_results.json,Medium,Automatic mapping of service account,0,0,74.87685
+task3_outputs\kubescape_results.json,High,Privileged container,0,0,95.32468
+task3_outputs\kubescape_results.json,Medium,Images from allowed registry,0,0,0.0
+task3_outputs\kubescape_results.json,Medium,Missing network policy,0,0,42.6146

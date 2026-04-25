@@ -1,0 +1,110 @@
+element1:
+  name: Audit Logs
+  requirements:
+  - requirement 1
+  - requirement 2
+element2:
+  name: Kubeconfig Permissions
+  requirements:
+  - requirement 1
+  - requirement 2
+element3:
+  name: Kubelet Configuration Permissions
+  requirements:
+  - requirement 1
+  - requirement 2
+element4:
+  name: Kubelet Configuration File Ownership
+  requirements:
+  - requirement 1
+  - requirement 2
+element5:
+  name: Kubelet Configuration File Permissions
+  requirements:
+  - requirement 1
+  - requirement 2
+element6:
+  name: Anonymous Auth
+  requirements:
+  - requirement 1
+  - requirement 2
+element7:
+  name: Authorization Mode
+  requirements:
+  - requirement 1
+  - requirement 2
+element8:
+  name: Client CA File
+  requirements:
+  - requirement 1
+  - requirement 2
+element9:
+  name: Read-Only Port
+  requirements:
+  - requirement 1
+  - requirement 2
+element10:
+  name: Streaming Connection Idle Timeout
+  requirements:
+  - requirement 1
+  - requirement 2
+element11:
+  name: Streaming Connection Idle Timeout - Protection
+  requirements:
+  - requirement 1
+  - requirement 2
+element12:
+  name: Streaming Connection Idle Timeout - Rotation
+  requirements:
+  - requirement 1
+  - requirement 2
+element13:
+  name: Streaming Connection Idle Timeout - Protect
+  requirements:
+  - requirement 1
+  - requirement 2
+element14:
+  name: Cluster Admin Role Usage
+  requirements:
+  - 4.1.1
+  - 4.1.2
+  - 4.1.3
+  - 4.1.4
+  - 4.1.5
+  - 4.1.6
+  - 4.1.7
+  - 4.1.8
+  - 4.2.1
+  - 4.2.2
+  - 4.2.3
+  - 4.2.4
+  - 4.2.5
+  - 4.2.6
+  - 4.2.7
+element15:
+  name: Minimize the admission of root containers
+  requirements:
+  - requirement 4.2.6
+  - requirement 4.2.7
+  - requirement 4.2.8
+  - requirement 4.3.1
+  - requirement 4.3.2
+  - requirement 4.3.3
+  - requirement 4.4.1
+  - requirement 4.4.2
+  - requirement 4.6.1
+  - requirement 4.6.2
+element16:
+  name: AmazonEKSNetworkingPolicy
+  requirements:
+  - requirement 1
+  - requirement 2
+element17:
+  name: AWS IAM Authenticator for Kubernetes
+  requirements:
+  - requirement 1
+  - requirement 2
+  - requirement 3
+  - requirement 4
+  - requirement 5
+  - requirement 6

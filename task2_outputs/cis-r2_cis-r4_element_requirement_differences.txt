@@ -1,0 +1,151 @@
+Cluster Admin Role Usage,ABSENT-IN-cis-r2_cis-r4_cis-r2-kdes.yaml,PRESENT-IN-cis-r2_cis-r4_cis-r4-kdes.yaml,NA
+Create administrative boundaries between resources using namespaces (Manual),ABSENT-IN-cis-r2_cis-r4_cis-r2-kdes.yaml,PRESENT-IN-cis-r2_cis-r4_cis-r4-kdes.yaml,NA
+Encrypt traffic to HTTPS load balancers with TLS certificates (Manual),ABSENT-IN-cis-r2_cis-r4_cis-r2-kdes.yaml,PRESENT-IN-cis-r2_cis-r4_cis-r4-kdes.yaml,NA
+Ensure all Namespaces have Network Policies defined (Manual),ABSENT-IN-cis-r2_cis-r4_cis-r2-kdes.yaml,PRESENT-IN-cis-r2_cis-r4_cis-r4-kdes.yaml,NA
+Ensure CNI plugin supports network policies. (Manual),ABSENT-IN-cis-r2_cis-r4_cis-r2-kdes.yaml,PRESENT-IN-cis-r2_cis-r4_cis-r4-kdes.yaml,NA
+Ensure Image Vulnerability Scanning using Amazon ECR image scanning or a third party provider (Automated),ABSENT-IN-cis-r2_cis-r4_cis-r2-kdes.yaml,PRESENT-IN-cis-r2_cis-r4_cis-r4-kdes.yaml,NA
+Ensure Network Policy is Enabled and set as appropriate (Automated),ABSENT-IN-cis-r2_cis-r4_cis-r2-kdes.yaml,PRESENT-IN-cis-r2_cis-r4_cis-r4-kdes.yaml,NA
+HTTPS Load Balancer Encryption,ABSENT-IN-cis-r2_cis-r4_cis-r2-kdes.yaml,PRESENT-IN-cis-r2_cis-r4_cis-r4-kdes.yaml,NA
+Manage Kubernetes RBAC users with AWS IAM Authenticator for Kubernetes or Upgrade to AWS CLI v1.16.156 or greater (Manual),ABSENT-IN-cis-r2_cis-r4_cis-r2-kdes.yaml,PRESENT-IN-cis-r2_cis-r4_cis-r4-kdes.yaml,NA
+Minimize cluster access to read-only for Amazon ECR (Manual),ABSENT-IN-cis-r2_cis-r4_cis-r2-kdes.yaml,PRESENT-IN-cis-r2_cis-r4_cis-r4-kdes.yaml,NA
+Minimize Container Registries to only those approved (Manual),ABSENT-IN-cis-r2_cis-r4_cis-r2-kdes.yaml,PRESENT-IN-cis-r2_cis-r4_cis-r4-kdes.yaml,NA
+Minimize the admission of containers with allowPrivilegeEscalation (Manual),ABSENT-IN-cis-r2_cis-r4_cis-r2-kdes.yaml,PRESENT-IN-cis-r2_cis-r4_cis-r4-kdes.yaml,NA
+Minimize user access to Amazon ECR (Manual),ABSENT-IN-cis-r2_cis-r4_cis-r2-kdes.yaml,PRESENT-IN-cis-r2_cis-r4_cis-r4-kdes.yaml,NA
+Prefer using secrets as files over secrets as environment variables (Automated),ABSENT-IN-cis-r2_cis-r4_cis-r2-kdes.yaml,PRESENT-IN-cis-r2_cis-r4_cis-r4-kdes.yaml,NA
+--authorization-mode,ABSENT-IN-cis-r2_cis-r4_cis-r4-kdes.yaml,PRESENT-IN-cis-r2_cis-r4_cis-r2-kdes.yaml,NA
+--eventRecordQPS,ABSENT-IN-cis-r2_cis-r4_cis-r4-kdes.yaml,PRESENT-IN-cis-r2_cis-r4_cis-r2-kdes.yaml,NA
+--make-iptables-util-chains,ABSENT-IN-cis-r2_cis-r4_cis-r4-kdes.yaml,PRESENT-IN-cis-r2_cis-r4_cis-r2-kdes.yaml,NA
+--read-only-port,ABSENT-IN-cis-r2_cis-r4_cis-r4-kdes.yaml,PRESENT-IN-cis-r2_cis-r4_cis-r2-kdes.yaml,NA
+--rotate-certificates,ABSENT-IN-cis-r2_cis-r4_cis-r4-kdes.yaml,PRESENT-IN-cis-r2_cis-r4_cis-r2-kdes.yaml,NA
+--rotate-KubeletServerCertificate,ABSENT-IN-cis-r2_cis-r4_cis-r4-kdes.yaml,PRESENT-IN-cis-r2_cis-r4_cis-r2-kdes.yaml,NA
+--streaming-connection-idle-timeout,ABSENT-IN-cis-r2_cis-r4_cis-r4-kdes.yaml,PRESENT-IN-cis-r2_cis-r4_cis-r2-kdes.yaml,NA
+Anonymous Auth,ABSENT-IN-cis-r2_cis-r4_cis-r4-kdes.yaml,PRESENT-IN-cis-r2_cis-r4_cis-r2-kdes.yaml,NA
+Audit Logs,ABSENT-IN-cis-r2_cis-r4_cis-r4-kdes.yaml,PRESENT-IN-cis-r2_cis-r4_cis-r2-kdes.yaml,NA
+Client CA File,ABSENT-IN-cis-r2_cis-r4_cis-r4-kdes.yaml,PRESENT-IN-cis-r2_cis-r4_cis-r2-kdes.yaml,NA
+External Secret Storage,ABSENT-IN-cis-r2_cis-r4_cis-r4-kdes.yaml,PRESENT-IN-cis-r2_cis-r4_cis-r2-kdes.yaml,NA
+kubeconfig Permissions,ABSENT-IN-cis-r2_cis-r4_cis-r4-kdes.yaml,PRESENT-IN-cis-r2_cis-r4_cis-r2-kdes.yaml,NA
+Kubelet Configuration File Ownership,ABSENT-IN-cis-r2_cis-r4_cis-r4-kdes.yaml,PRESENT-IN-cis-r2_cis-r4_cis-r2-kdes.yaml,NA
+Kubelet Configuration File Permissions,ABSENT-IN-cis-r2_cis-r4_cis-r4-kdes.yaml,PRESENT-IN-cis-r2_cis-r4_cis-r2-kdes.yaml,NA
+Kubelet Configuration Permissions,ABSENT-IN-cis-r2_cis-r4_cis-r4-kdes.yaml,PRESENT-IN-cis-r2_cis-r4_cis-r2-kdes.yaml,NA
+TLS certificates,ABSENT-IN-cis-r2_cis-r4_cis-r4-kdes.yaml,PRESENT-IN-cis-r2_cis-r4_cis-r2-kdes.yaml,NA
+unparsed_output,ABSENT-IN-cis-r2_cis-r4_cis-r2-kdes.yaml,PRESENT-IN-cis-r2_cis-r4_cis-r4-kdes.yaml,element1:
+  name: Enable audit Logs (Automated)
+  requirements:
+    - requirement 1
+    - requirement 2
+
+element2:
+  name: Ensure audit logs are collected and managed (Manual)
+  requirements:
+    - requirement 1
+    - requirement 2
+
+element3:
+  name: Ensure kubeconfig file permissions are set to 644 or more restrictive (Automated)
+  requirements:
+    - requirement 1
+    - requirement 2
+
+element4:
+  name: Ensure kubelet kubeconfig file ownership is set to root:root (Automated)
+  requirements:
+    - requirement 1
+    - requirement 2
+
+element5:
+  name: Ensure kubelet configuration file has permissions set to 644 or more restrictive (Automated)
+  requirements:
+    - requirement 1
+    - requirement 2
+
+element6:
+  name: Ensure kubelet configuration file ownership is set to root:root (Automated)
+  requirements:
+    - requirement 1
+    - requirement 2
+
+element7:
+  name: Ensure kubelet configuration file ownership is set to root:root (Automated)
+  requirements:
+    - requirement 1
+    - requirement 2
+
+element8:
+  name: Ensure Anonymous Auth is Not Enabled (Automated)
+  requirements:
+    - requirement 1
+    - requirement 2
+
+element9:
+  name: Ensure --authorization-mode argument is not set to AlwaysAllow (Automated)
+  requirements:
+    - requirement 1
+    - requirement 2
+
+element10:
+  name: Ensure a Client CA File is Configured (Automated)
+  requirements:
+    - requirement 1
+    - requirement 2
+
+element11:
+  name: Ensure the --read-only-port is disabled (Automated)
+  requirements:
+    - requirement 1
+    - requirement 2
+
+element12:
+  name: Ensure the --streaming-connection-idle-timeout argument is not set to 0 (Automated)
+  requirements:
+    - requirement 1
+    - requirement 2
+
+element13:
+  name: Ensure the --make -iptables -util-chains argument is set to true (Automated)
+  requirements
+unparsed_output,ABSENT-IN-cis-r2_cis-r4_cis-r4-kdes.yaml,PRESENT-IN-cis-r2_cis-r4_cis-r2-kdes.yaml,element1:
+  name: Cluster Admin Role Usage
+  requirements:
+    - requirement 1: Automated
+    - requirement 2: Automated
+    - requirement 3: Automated
+    - requirement 4: Automated
+    - requirement 5: Automated
+    - requirement 6: Automated
+    - requirement 7: Automated
+    - requirement 8: Automated
+    - requirement 9: Automated
+    - requirement 10: Automated
+    - requirement 11: Automated
+    - requirement 12: Automated
+    - requirement 13: Automated
+    - requirement 14: Automated
+    - requirement 15: Automated
+    - requirement 16: Automated
+    - requirement 17: Automated
+    - requirement 18: Automated
+    - requirement 19: Automated
+    - requirement 20: Automated
+- element2:
+  name: Security Considerations
+  requirements:
+    - requirement 1: Manual
+    - requirement 2: Manual
+    - requirement 3: Manual
+    - requirement 4: Manual
+    - requirement 5: Manual
+    - requirement 6: Manual
+    - requirement 7: Manual
+    - requirement 8: Manual
+    - requirement 9: Manual
+    - requirement 10: Manual
+    - requirement 11: Manual
+    - requirement 12: Manual
+    - requirement 13: Manual
+    - requirement 14: Manual
+    - requirement 15: Manual
+    - requirement 16: Manual
+    - requirement 17: Manual
+    - requirement 18: Manual
+    - requirement 19: Manual
+    - requirement 20: Manual

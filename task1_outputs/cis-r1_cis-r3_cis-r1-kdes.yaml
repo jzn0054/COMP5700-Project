@@ -1,0 +1,185 @@
+element1:
+  name: Enable audit Logs (Automated)
+  requirements:
+  - requirement 1
+  - requirement 2
+element2:
+  name: Ensure audit logs are collected and managed (Automated)
+  requirements:
+  - requirement 1
+  - requirement 2
+element3:
+  name: RotateKubeletServerCertificate
+  requirements:
+  - requirement 1
+  - requirement 2
+element4:
+  name: ClusterAdminRoleUsage
+  requirements:
+  - requirement 1
+  - requirement 2
+element5:
+  name: SecretsAccessControl
+  requirements:
+  - requirement 1
+  - requirement 2
+  - requirement 3
+element6:
+  name: PodAccessControl
+  requirements:
+  - requirement 1
+  - requirement 2
+  - requirement 3
+element7:
+  name: ServiceAccountTokenMounting
+  requirements:
+  - requirement 1
+  - requirement 2
+  - requirement 3
+element8:
+  name: ClusterNetworkNamespaceAccess
+  requirements:
+  - requirement 1
+  - requirement 2
+  - requirement 3
+element9:
+  name: PrivilegedContainerAdmission
+  requirements:
+  - requirement 1
+  - requirement 2
+  - requirement 3
+element10:
+  name: NetworkPolicyAdmission
+  requirements:
+  - requirement 1
+  - requirement 2
+  - requirement 3
+element11:
+  name: NamespacedNamespaceNetworkPolicies
+  requirements:
+  - requirement 1
+  - requirement 2
+  - requirement 3
+element12:
+  name: CNI Plugin Support
+  requirements:
+  - requirement 1
+  - requirement 2
+element13:
+  name: NamespacesNetworkPolicies
+  requirements:
+  - requirement 1
+  - requirement 2
+  - requirement 3
+element14:
+  name: SecretsFileOverEnvironmentVariables
+  requirements:
+  - requirement 1
+  - requirement 2
+element15:
+  name: Minimize admission of root containers (Automated)
+  requirements:
+  - requirement 1
+  - requirement 2
+element16:
+  name: Minimize admission of containers with added capabilities (Manual)
+  requirements:
+  - requirement 1
+element17:
+  name: Minimize admission of containers with capabilities assigned (Automated)
+  requirements:
+  - requirement 1
+element18:
+  name: Ensure CNI plugin supports network policies. (Manual)
+  requirements:
+  - requirement 1
+element19:
+  name: Ensure that all Namespaces have Network Policies defined (Manual)
+  requirements:
+  - requirement 1
+element20:
+  name: Prefer using secrets as files over secrets as environment variables (Manual)
+  requirements:
+  - requirement 1
+element21:
+  name: Consider external secret storage (Manual)
+  requirements:
+  - requirement 1
+element22:
+  name: Create administrative boundaries between resources using namespaces (Manual)
+  requirements:
+  - requirement 1
+element23:
+  name: Apply Security Context to Your Pods and Containers (Manual)
+  requirements:
+  - requirement 1
+element24:
+  name: Ensure Image Vulnerability Scanning using Amazon ECR image scanning or a third
+    party provider (Automated)
+  requirements:
+  - requirement 1
+element25:
+  name: Minimize user access to Amazon ECR (Manual)
+  requirements:
+  - requirement 1
+element26:
+  name: Minimize cluster access to read-only for Amazon ECR (Manual)
+  requirements:
+  - requirement 1
+element27:
+  name: Minimize Container Registries to only those approved (Manual)
+  requirements:
+  - requirement 1
+element28:
+  name: Prefer using dedicated EKS Service Accounts (Automated)
+  requirements:
+  - requirement 1
+element29:
+  name: Ensure Kubernetes Secrets are encrypted using Customer Master Keys (CMKs)
+    managed in AWS KMS (Manual)
+  requirements:
+  - requirement 1
+element30:
+  name: Restrict Access to the Control Plane Endpoint (Manual)
+  requirements:
+  - requirement 1
+  - requirement 2
+  - requirement 3
+  - requirement 4
+  - requirement 5
+element31:
+  name: Ensure clusters are created with Private Endpoint Enabled and Public Access
+    Disabled (Manual)
+  requirements:
+  - requirement 1
+  - requirement 2
+  - requirement 3
+  - requirement 4
+  - requirement 5
+element32:
+  name: Ensure clusters are created with Private Nodes (Manual)
+  requirements:
+  - requirement 1
+  - requirement 2
+  - requirement 3
+  - requirement 4
+element33:
+  name: Ensure Network Policy is Enabled and set as appropriate (Manual)
+  requirements:
+  - requirement 1
+  - requirement 2
+  - requirement 3
+element34:
+  name: Encrypt traffic to HTTPS load balancers with TLS certificates (Manual)
+  requirements:
+  - requirement 1
+  - requirement 2
+element35:
+  name: Manage Kubernetes RBAC users with AWS IAM Authenticator for Kubernetes (Manual)
+  requirements:
+  - requirement 1
+  - requirement 2
+element36:
+  name: Consider Fargate for running untrusted workloads (Manual)
+  requirements:
+  - requirement 1

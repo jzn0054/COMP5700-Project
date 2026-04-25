@@ -1,0 +1,142 @@
+element1:
+  name: unparsed_output
+  requirements:
+  - "element1:\n  name: Enable audit Logs (Automated)\n  requirements:\n    - requirement\
+    \ 1\n    - requirement 2\n\nelement2:\n  name: Ensure audit logs are collected\
+    \ and managed (Manual)\n  requirements:\n    - requirement 1\n    - requirement\
+    \ 2\n\nelement3:\n  name: Ensure kubeconfig file permissions are set to 644 or\
+    \ more restrictive (Automated)\n  requirements:\n    - requirement 1\n    - requirement\
+    \ 2\n\nelement4:\n  name: Ensure kubelet kubeconfig file ownership is set to root:root\
+    \ (Automated)\n  requirements:\n    - requirement 1\n    - requirement 2\n\nelement5:\n\
+    \  name: Ensure kubelet configuration file has permissions set to 644 or more\
+    \ restrictive (Automated)\n  requirements:\n    - requirement 1\n    - requirement\
+    \ 2\n\nelement6:\n  name: Ensure kubelet configuration file ownership is set to\
+    \ root:root (Automated)\n  requirements:\n    - requirement 1\n    - requirement\
+    \ 2\n\nelement7:\n  name: Ensure kubelet configuration file ownership is set to\
+    \ root:root (Automated)\n  requirements:\n    - requirement 1\n    - requirement\
+    \ 2\n\nelement8:\n  name: Ensure Anonymous Auth is Not Enabled (Automated)\n \
+    \ requirements:\n    - requirement 1\n    - requirement 2\n\nelement9:\n  name:\
+    \ Ensure --authorization -mode argument is not set to AlwaysAllow (Automated)\n\
+    \  requirements:\n    - requirement 1\n    - requirement 2\n\nelement10:\n  name:\
+    \ Ensure a Client CA File is Configured (Automated)\n  requirements:\n    - requirement\
+    \ 1\n    - requirement 2\n\nelement11:\n  name: Ensure the --read-only-port is\
+    \ disabled (Automated)\n  requirements:\n    - requirement 1\n    - requirement\
+    \ 2\n\nelement12:\n  name: Ensure the --streaming -connection -idle-timeout argument\
+    \ is not set to 0 (Automated)\n  requirements:\n    - requirement 1\n    - requirement\
+    \ 2\n\nelement13:\n  name: Ensure the --make -iptables -util-chains argument is\
+    \ set to true (Automated)\n  requirements"
+element2:
+  name: Cluster Admin Role Usage
+  requirements:
+  - '{''requirement 1'': ''Automated''}'
+  - '{''requirement 2'': ''Minimize access to secrets''}'
+  - '{''requirement 3'': ''Minimize wildcard use in Roles and ClusterRoles''}'
+  - '{''requirement 4'': ''Minimize access to create pods''}'
+  - '{''requirement 5'': ''Ensure that default service accounts are not actively used.''}'
+  - '{''requirement 6'': ''Ensure that Service Account Tokens are only mounted where
+    necessary''}'
+  - '{''requirement 7'': ''Limit use of the Bind, Impersonate and Escalate permissions
+    in the Kubernetes cluster''}'
+  - '{''requirement 8'': ''Minimize the admission of privileged containers''}'
+  - '{''requirement 9'': ''Minimize the admission of containers wishing to share the
+    host process ID namespace''}'
+  - '{''requirement 10'': ''Minimize the admission of containers wishing to share
+    the host IPC namespace''}'
+  - '{''requirement 11'': ''Minimize the admission of containers wishing to share
+    the host network namespace''}'
+  - '{''requirement 12'': ''Minimize the admission of containers with allowPrivilegeEscalation''}'
+  - '{''requirement 13'': ''Ensure CNI plugin supports network policies.''}'
+  - '{''requirement 14'': ''Ensure that all Namespaces have Network Policies defined''}'
+  - '{''requirement 15'': ''Prefer using secrets as files over secrets as environment
+    variables''}'
+element3:
+  name: Network Policies
+  requirements:
+  - '{''requirement 1'': ''Ensure that all Namespaces have Network Policies defined''}'
+  - '{''requirement 2'': ''Prefer using secrets as files over secrets as environment
+    variables''}'
+element4:
+  name: External Secret Storage
+  requirements:
+  - requirement 1
+  - requirement 2
+element5:
+  name: Administrative Boundaries
+  requirements:
+  - requirement 1
+  - requirement 2
+element6:
+  name: Image Vulnerability Scanning
+  requirements:
+  - requirement 1
+  - requirement 2
+element7:
+  name: Amazon ECR Image Scanning
+  requirements:
+  - requirement 1
+  - requirement 2
+element8:
+  name: Minimize User Access
+  requirements:
+  - requirement 1
+  - requirement 2
+element9:
+  name: Minimize Cluster Access
+  requirements:
+  - requirement 1
+  - requirement 2
+element10:
+  name: Minimize Container Registries
+  requirements:
+  - requirement 1
+  - requirement 2
+element11:
+  name: Approved Registries
+  requirements:
+  - requirement 1
+  - requirement 2
+element12:
+  name: Kubernetes Secrets
+  requirements:
+  - requirement 1
+  - requirement 2
+element13:
+  name: Customer Master Keys
+  requirements:
+  - requirement 1
+  - requirement 2
+element14:
+  name: Network Policy
+  requirements:
+  - requirement 1
+  - requirement 2
+element15:
+  name: TLS Certificates
+  requirements:
+  - requirement 1
+  - requirement 2
+element16:
+  name: IAM Authenticator
+  requirements:
+  - requirement 1
+  - requirement 2
+element17:
+  name: AWS CLI v1.16.156+
+  requirements:
+  - requirement 1
+  - requirement 2
+element18:
+  name: Private Endpoint
+  requirements:
+  - requirement 1
+  - requirement 2
+element19:
+  name: Public Access
+  requirements:
+  - requirement 1
+  - requirement 2
+element20:
+  name: Private Nodes
+  requirements:
+  - requirement 1
+  - requirement 2

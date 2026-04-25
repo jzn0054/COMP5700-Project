@@ -1,0 +1,107 @@
+element1:
+  name: Audit Logs (Manual)
+  requirements:
+  - 3.1.1
+  - 3.1.2
+  - 3.1.3
+  - 3.1.4
+  - 3.2.1
+  - 3.2.2
+  - 3.2.3
+  - 3.2.4
+  - 3.2.5
+  - 3.2.6
+  - 3.2.7
+  - 3.2.8
+  - 3.2.9
+  - 3.2.10
+element2:
+  name: RotateKubeletServerCertificate
+  requirements:
+  - requirement 1
+  - requirement 2
+element3:
+  name: Minimize the admission of root containers (Automated)
+  requirements:
+  - requirement 1
+  - requirement 2
+element4:
+  name: Minimize the admission of containers with added capabilities (Manual)
+  requirements:
+  - requirement 1
+  - requirement 2
+element5:
+  name: Ensure CNI plugin supports network policies. (Manual)
+  requirements:
+  - requirement 1
+  - requirement 2
+element6:
+  name: Ensure that all Namespaces have Network Policies defined (Manual)
+  requirements:
+  - requirement 1
+  - requirement 2
+element7:
+  name: Prefer using secrets as files over secrets as environment variables (Manual)
+  requirements:
+  - requirement 1
+  - requirement 2
+element8:
+  name: Minimize user access to Amazon ECR (Manual)
+  requirements:
+  - requirement 1
+  - requirement 2
+element9:
+  name: Minimize cluster access to read-only for Amazon ECR (Manual)
+  requirements:
+  - requirement 1
+  - requirement 2
+element10:
+  name: Minimize Container Registries to only those approved (Manual)
+  requirements:
+  - requirement 1
+  - requirement 2
+element11:
+  name: Prefer using dedicated EKS Service Accounts (Manual)
+  requirements:
+  - requirement 1
+  - requirement 2
+element12:
+  name: Ensure Kubernetes Secrets are encrypted using Customer Master Keys (CMKs)
+    managed in AWS KMS (Manual)
+  requirements:
+  - requirement 1
+  - requirement 2
+element13:
+  name: Restrict Access to the Control Plane Endpoint (Manual)
+  requirements:
+  - requirement 1
+  - requirement 2
+element14:
+  name: Ensure clusters are created with Private Endpoint Enabled and Public Access
+    Disabled (Manual)
+  requirements:
+  - requirement 1
+  - requirement 2
+element15:
+  name: Ensure clusters are created with Private Nodes (Manual)
+  requirements:
+  - requirement 1
+  - requirement 2
+element16:
+  name: Ensure Network Policy is Enabled and set as appropriate (Manual)
+  requirements:
+  - requirement 1
+  - requirement 2
+element17:
+  name: Encrypt traffic to HTTPS load balancers with TLS certificates (Manual)
+  requirements:
+  - requirement 1
+element18:
+  name: Manage Kubernetes RBAC users with AWS IAM Authenticator for Kubernetes (Manual)
+  requirements:
+  - requirement 1
+  - requirement 2
+element19:
+  name: Consider Fargate for running untrusted workloads (Manual)
+  requirements:
+  - requirement 1

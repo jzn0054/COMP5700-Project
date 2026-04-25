@@ -1,0 +1,166 @@
+element1:
+  name: Audit Logs
+  requirements:
+  - requirement 1
+  - requirement 2
+element2:
+  name: kubeconfig File Permissions
+  requirements:
+  - requirement 1
+  - requirement 2
+element3:
+  name: Kubelet Configuration File Permissions
+  requirements:
+  - requirement 1
+  - requirement 2
+element4:
+  name: Kubelet Configuration File Ownership
+  requirements:
+  - requirement 1
+  - requirement 2
+element5:
+  name: Anonymous Auth
+  requirements:
+  - requirement 1
+  - requirement 2
+element6:
+  name: --authorization-mode
+  requirements:
+  - requirement 1
+  - requirement 2
+element7:
+  name: --read-only-port
+  requirements:
+  - requirement 1
+  - requirement 2
+element8:
+  name: --streaming-connection-idle-timeout
+  requirements:
+  - requirement 1
+  - requirement 2
+element9:
+  name: --make-iptables-util-chains
+  requirements:
+  - requirement 1
+  - requirement 2
+element10:
+  name: --eventRecordQPS
+  requirements:
+  - requirement 1
+  - requirement 2
+element11:
+  name: --rotate-certificates
+  requirements:
+  - requirement 1
+  - requirement 2
+element12:
+  name: RotateKubeletServerCertificate
+  requirements:
+  - requirement 1
+element13:
+  name: Cluster-Admin Role Usage
+  requirements:
+  - '{''requirement 1'': ''Manual''}'
+  - '{''requirement 2'': ''Manual''}'
+  - '{''requirement 3'': ''Manual''}'
+  - '{''requirement 4'': ''Manual''}'
+  - '{''requirement 5'': ''Manual''}'
+  - '{''requirement 6'': ''Manual''}'
+  - '{''requirement 7'': ''Manual''}'
+  - '{''requirement 8'': ''Manual''}'
+  - '{''requirement 9'': ''Manual''}'
+  - '{''requirement 10'': ''Manual''}'
+  - '{''requirement 11'': ''Manual''}'
+  - '{''requirement 12'': ''Manual''}'
+  - '{''requirement 13'': ''Manual''}'
+  - '{''requirement 14'': ''Manual''}'
+  - '{''requirement 15'': ''Manual''}'
+  - '{''requirement 16'': ''Manual''}'
+  - '{''requirement 17'': ''Manual''}'
+  - '{''requirement 18'': ''Manual''}'
+  - '{''requirement 19'': ''Manual''}'
+  - '{''requirement 20'': ''Manual''}'
+element14:
+  name: Kubernetes Cluster Security
+  requirements:
+  - '{''requirement 1'': ''Automated''}'
+  - '{''requirement 2'': ''Automated''}'
+  - '{''requirement 3'': ''Automated''}'
+  - '{''requirement 4'': ''Automated''}'
+  - '{''requirement 5'': ''Automated''}'
+  - '{''requirement 6'': ''Automated''}'
+  - '{''requirement 7'': ''Automated''}'
+  - '{''requirement 8'': ''Automated''}'
+  - '{''requirement 9'': ''Automated''}'
+  - '{''requirement 10'': ''Automated''}'
+  - '{''requirement 11'': ''Automated''}'
+  - '{''requirement 12'': ''Automated''}'
+  - '{''requirement 13'': ''Automated''}'
+  - '{''requirement 14'': ''Automated''}'
+  - '{''requirement 15'': ''Automated''}'
+  - '{''requirement 16'': ''Automated''}'
+  - '{''requirement 17'': ''Automated''}'
+  - '{''requirement 18'': ''Automated''}'
+  - '{''requirement 19'': ''Automated''}'
+  - '{''requirement 20'': ''Automated''}'
+element15:
+  name: Minimize the admission of containers with allowPrivilegeEscalation (Manual)
+  requirements:
+  - requirement 1
+  - requirement 2
+element16:
+  name: Ensure CNI plugin supports network policies. (Manual)
+  requirements:
+  - requirement 1
+element17:
+  name: Ensure all Namespaces have Network Policies defined (Manual)
+  requirements:
+  - requirement 1
+element18:
+  name: Prefer using secrets as files over secrets as environment variables (Automated)
+  requirements:
+  - requirement 1
+element19:
+  name: Create administrative boundaries between resources using namespaces (Manual)
+  requirements:
+  - requirement 1
+element20:
+  name: Ensure Image Vulnerability Scanning using Amazon ECR image scanning or a third
+    party provider (Automated)
+  requirements:
+  - requirement 1
+element21:
+  name: Minimize user access to Amazon ECR (Manual)
+  requirements:
+  - requirement 1
+element22:
+  name: Minimize cluster access to read-only for Amazon ECR (Manual)
+  requirements:
+  - requirement 1
+element23:
+  name: Minimize Container Registries to only those approved (Manual)
+  requirements:
+  - requirement 1
+element24:
+  name: Ensure Network Policy is Enabled and set as appropriate (Automated)
+  requirements:
+  - requirement 1
+element25:
+  name: Encrypt traffic to HTTPS load balancers with TLS certificates (Manual)
+  requirements:
+  - requirement 1
+element26:
+  name: Manage Kubernetes RBAC users with AWS IAM Authenticator for Kubernetes or
+    Upgrade to AWS CLI v1.16.156 or greater (Manual)
+  requirements:
+  - requirement 1
+element27:
+  name: AmazonEKSNetworkingPolicy
+  requirements:
+  - requirement 1
+  - requirement 2
+element28:
+  name: TLS certificates
+  requirements:
+  - requirement 1
+  - requirement 2

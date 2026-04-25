@@ -1,0 +1,32 @@
+--rotateKubeletServerCertificate,ABSENT-IN-cis-r2_cis-r3_cis-r2-kdes.yaml,PRESENT-IN-cis-r2_cis-r3_cis-r3-kdes.yaml,NA
+AWS CLI v1.16.156+,ABSENT-IN-cis-r2_cis-r3_cis-r2-kdes.yaml,PRESENT-IN-cis-r2_cis-r3_cis-r3-kdes.yaml,NA
+AWS IAM Authenticator,ABSENT-IN-cis-r2_cis-r3_cis-r2-kdes.yaml,PRESENT-IN-cis-r2_cis-r3_cis-r3-kdes.yaml,NA
+AWS KMS,ABSENT-IN-cis-r2_cis-r3_cis-r2-kdes.yaml,PRESENT-IN-cis-r2_cis-r3_cis-r3-kdes.yaml,NA
+Kubeconfig Permissions,ABSENT-IN-cis-r2_cis-r3_cis-r2-kdes.yaml,PRESENT-IN-cis-r2_cis-r3_cis-r3-kdes.yaml,NA
+Kubelet Configuration Permissions,ABSENT-IN-cis-r2_cis-r3_cis-r2-kdes.yaml,PRESENT-IN-cis-r2_cis-r3_cis-r3-kdes.yaml,NA
+Kubernetes RBAC,ABSENT-IN-cis-r2_cis-r3_cis-r2-kdes.yaml,PRESENT-IN-cis-r2_cis-r3_cis-r3-kdes.yaml,NA
+Kubernetes Secrets Encryption,ABSENT-IN-cis-r2_cis-r3_cis-r2-kdes.yaml,PRESENT-IN-cis-r2_cis-r3_cis-r3-kdes.yaml,NA
+Public Access,ABSENT-IN-cis-r2_cis-r3_cis-r2-kdes.yaml,PRESENT-IN-cis-r2_cis-r3_cis-r3-kdes.yaml,NA
+--rotate -KubeletServerCertificate,ABSENT-IN-cis-r2_cis-r3_cis-r3-kdes.yaml,PRESENT-IN-cis-r2_cis-r3_cis-r2-kdes.yaml,NA
+AWS CLI v1.16.156 or greater,ABSENT-IN-cis-r2_cis-r3_cis-r3-kdes.yaml,PRESENT-IN-cis-r2_cis-r3_cis-r2-kdes.yaml,NA
+Customer Master Keys,ABSENT-IN-cis-r2_cis-r3_cis-r3-kdes.yaml,PRESENT-IN-cis-r2_cis-r3_cis-r2-kdes.yaml,NA
+IAM Authenticator,ABSENT-IN-cis-r2_cis-r3_cis-r3-kdes.yaml,PRESENT-IN-cis-r2_cis-r3_cis-r2-kdes.yaml,NA
+kubeconfig File Permissions,ABSENT-IN-cis-r2_cis-r3_cis-r3-kdes.yaml,PRESENT-IN-cis-r2_cis-r3_cis-r2-kdes.yaml,NA
+Network Policy,ABSENT-IN-cis-r2_cis-r3_cis-r3-kdes.yaml,PRESENT-IN-cis-r2_cis-r3_cis-r2-kdes.yaml,NA
+Public Access Disabled,ABSENT-IN-cis-r2_cis-r3_cis-r3-kdes.yaml,PRESENT-IN-cis-r2_cis-r3_cis-r2-kdes.yaml,NA
+RBAC Users,ABSENT-IN-cis-r2_cis-r3_cis-r3-kdes.yaml,PRESENT-IN-cis-r2_cis-r3_cis-r2-kdes.yaml,NA
+TLS Certificates,ABSENT-IN-cis-r2_cis-r3_cis-r3-kdes.yaml,PRESENT-IN-cis-r2_cis-r3_cis-r2-kdes.yaml,NA
+Cluster Admin Role Usage,ABSENT-IN-cis-r2_cis-r3_cis-r2-kdes.yaml,PRESENT-IN-cis-r2_cis-r3_cis-r3-kdes.yaml,{'requirement 14': 'Ensure that all Namespaces have Network Policies defined.'}
+Cluster Admin Role Usage,ABSENT-IN-cis-r2_cis-r3_cis-r2-kdes.yaml,PRESENT-IN-cis-r2_cis-r3_cis-r3-kdes.yaml,{'requirement 5': 'Ensure default service accounts are not actively used'}
+Cluster Admin Role Usage,ABSENT-IN-cis-r2_cis-r3_cis-r2-kdes.yaml,PRESENT-IN-cis-r2_cis-r3_cis-r3-kdes.yaml,{'requirement 6': 'Ensure Service Account Tokens are only mounted where necessary'}
+Cluster Admin Role Usage,ABSENT-IN-cis-r2_cis-r3_cis-r2-kdes.yaml,PRESENT-IN-cis-r2_cis-r3_cis-r3-kdes.yaml,{'requirement 8': 'Minimize admission of privileged containers'}
+Cluster Admin Role Usage,ABSENT-IN-cis-r2_cis-r3_cis-r2-kdes.yaml,PRESENT-IN-cis-r2_cis-r3_cis-r3-kdes.yaml,{'requirement 9': 'Minimize admission of containers wishing to share the host process ID namespace'}
+Cluster Admin Role Usage,ABSENT-IN-cis-r2_cis-r3_cis-r3-kdes.yaml,PRESENT-IN-cis-r2_cis-r3_cis-r2-kdes.yaml,{'requirement 14': 'Ensure that all Namespaces have Network Policies defined'}
+Cluster Admin Role Usage,ABSENT-IN-cis-r2_cis-r3_cis-r3-kdes.yaml,PRESENT-IN-cis-r2_cis-r3_cis-r2-kdes.yaml,{'requirement 5': 'Ensure that default service accounts are not actively used.'}
+Cluster Admin Role Usage,ABSENT-IN-cis-r2_cis-r3_cis-r3-kdes.yaml,PRESENT-IN-cis-r2_cis-r3_cis-r2-kdes.yaml,{'requirement 6': 'Ensure that Service Account Tokens are only mounted where necessary'}
+Cluster Admin Role Usage,ABSENT-IN-cis-r2_cis-r3_cis-r3-kdes.yaml,PRESENT-IN-cis-r2_cis-r3_cis-r2-kdes.yaml,{'requirement 8': 'Minimize the admission of privileged containers'}
+Cluster Admin Role Usage,ABSENT-IN-cis-r2_cis-r3_cis-r3-kdes.yaml,PRESENT-IN-cis-r2_cis-r3_cis-r2-kdes.yaml,{'requirement 9': 'Minimize the admission of containers wishing to share the host process ID namespace'}
+Network Policies,ABSENT-IN-cis-r2_cis-r3_cis-r2-kdes.yaml,PRESENT-IN-cis-r2_cis-r3_cis-r3-kdes.yaml,{'requirement 1': 'Ensure CNI plugin supports network policies.'}
+Network Policies,ABSENT-IN-cis-r2_cis-r3_cis-r2-kdes.yaml,PRESENT-IN-cis-r2_cis-r3_cis-r3-kdes.yaml,{'requirement 2': 'Ensure that all Namespaces have Network Policies defined'}
+Network Policies,ABSENT-IN-cis-r2_cis-r3_cis-r3-kdes.yaml,PRESENT-IN-cis-r2_cis-r3_cis-r2-kdes.yaml,{'requirement 1': 'Ensure that all Namespaces have Network Policies defined'}
+Network Policies,ABSENT-IN-cis-r2_cis-r3_cis-r3-kdes.yaml,PRESENT-IN-cis-r2_cis-r3_cis-r2-kdes.yaml,{'requirement 2': 'Prefer using secrets as files over secrets as environment variables'}

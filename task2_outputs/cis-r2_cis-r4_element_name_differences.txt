@@ -1,0 +1,30 @@
+Cluster Admin Role Usage,ABSENT-IN-cis-r2_cis-r4_cis-r2-kdes.yaml,PRESENT-IN-cis-r2_cis-r4_cis-r4-kdes.yaml
+Create administrative boundaries between resources using namespaces (Manual),ABSENT-IN-cis-r2_cis-r4_cis-r2-kdes.yaml,PRESENT-IN-cis-r2_cis-r4_cis-r4-kdes.yaml
+Encrypt traffic to HTTPS load balancers with TLS certificates (Manual),ABSENT-IN-cis-r2_cis-r4_cis-r2-kdes.yaml,PRESENT-IN-cis-r2_cis-r4_cis-r4-kdes.yaml
+Ensure all Namespaces have Network Policies defined (Manual),ABSENT-IN-cis-r2_cis-r4_cis-r2-kdes.yaml,PRESENT-IN-cis-r2_cis-r4_cis-r4-kdes.yaml
+Ensure CNI plugin supports network policies. (Manual),ABSENT-IN-cis-r2_cis-r4_cis-r2-kdes.yaml,PRESENT-IN-cis-r2_cis-r4_cis-r4-kdes.yaml
+Ensure Image Vulnerability Scanning using Amazon ECR image scanning or a third party provider (Automated),ABSENT-IN-cis-r2_cis-r4_cis-r2-kdes.yaml,PRESENT-IN-cis-r2_cis-r4_cis-r4-kdes.yaml
+Ensure Network Policy is Enabled and set as appropriate (Automated),ABSENT-IN-cis-r2_cis-r4_cis-r2-kdes.yaml,PRESENT-IN-cis-r2_cis-r4_cis-r4-kdes.yaml
+HTTPS Load Balancer Encryption,ABSENT-IN-cis-r2_cis-r4_cis-r2-kdes.yaml,PRESENT-IN-cis-r2_cis-r4_cis-r4-kdes.yaml
+Manage Kubernetes RBAC users with AWS IAM Authenticator for Kubernetes or Upgrade to AWS CLI v1.16.156 or greater (Manual),ABSENT-IN-cis-r2_cis-r4_cis-r2-kdes.yaml,PRESENT-IN-cis-r2_cis-r4_cis-r4-kdes.yaml
+Minimize cluster access to read-only for Amazon ECR (Manual),ABSENT-IN-cis-r2_cis-r4_cis-r2-kdes.yaml,PRESENT-IN-cis-r2_cis-r4_cis-r4-kdes.yaml
+Minimize Container Registries to only those approved (Manual),ABSENT-IN-cis-r2_cis-r4_cis-r2-kdes.yaml,PRESENT-IN-cis-r2_cis-r4_cis-r4-kdes.yaml
+Minimize the admission of containers with allowPrivilegeEscalation (Manual),ABSENT-IN-cis-r2_cis-r4_cis-r2-kdes.yaml,PRESENT-IN-cis-r2_cis-r4_cis-r4-kdes.yaml
+Minimize user access to Amazon ECR (Manual),ABSENT-IN-cis-r2_cis-r4_cis-r2-kdes.yaml,PRESENT-IN-cis-r2_cis-r4_cis-r4-kdes.yaml
+Prefer using secrets as files over secrets as environment variables (Automated),ABSENT-IN-cis-r2_cis-r4_cis-r2-kdes.yaml,PRESENT-IN-cis-r2_cis-r4_cis-r4-kdes.yaml
+--authorization-mode,ABSENT-IN-cis-r2_cis-r4_cis-r4-kdes.yaml,PRESENT-IN-cis-r2_cis-r4_cis-r2-kdes.yaml
+--eventRecordQPS,ABSENT-IN-cis-r2_cis-r4_cis-r4-kdes.yaml,PRESENT-IN-cis-r2_cis-r4_cis-r2-kdes.yaml
+--make-iptables-util-chains,ABSENT-IN-cis-r2_cis-r4_cis-r4-kdes.yaml,PRESENT-IN-cis-r2_cis-r4_cis-r2-kdes.yaml
+--read-only-port,ABSENT-IN-cis-r2_cis-r4_cis-r4-kdes.yaml,PRESENT-IN-cis-r2_cis-r4_cis-r2-kdes.yaml
+--rotate-certificates,ABSENT-IN-cis-r2_cis-r4_cis-r4-kdes.yaml,PRESENT-IN-cis-r2_cis-r4_cis-r2-kdes.yaml
+--rotate-KubeletServerCertificate,ABSENT-IN-cis-r2_cis-r4_cis-r4-kdes.yaml,PRESENT-IN-cis-r2_cis-r4_cis-r2-kdes.yaml
+--streaming-connection-idle-timeout,ABSENT-IN-cis-r2_cis-r4_cis-r4-kdes.yaml,PRESENT-IN-cis-r2_cis-r4_cis-r2-kdes.yaml
+Anonymous Auth,ABSENT-IN-cis-r2_cis-r4_cis-r4-kdes.yaml,PRESENT-IN-cis-r2_cis-r4_cis-r2-kdes.yaml
+Audit Logs,ABSENT-IN-cis-r2_cis-r4_cis-r4-kdes.yaml,PRESENT-IN-cis-r2_cis-r4_cis-r2-kdes.yaml
+Client CA File,ABSENT-IN-cis-r2_cis-r4_cis-r4-kdes.yaml,PRESENT-IN-cis-r2_cis-r4_cis-r2-kdes.yaml
+External Secret Storage,ABSENT-IN-cis-r2_cis-r4_cis-r4-kdes.yaml,PRESENT-IN-cis-r2_cis-r4_cis-r2-kdes.yaml
+kubeconfig Permissions,ABSENT-IN-cis-r2_cis-r4_cis-r4-kdes.yaml,PRESENT-IN-cis-r2_cis-r4_cis-r2-kdes.yaml
+Kubelet Configuration File Ownership,ABSENT-IN-cis-r2_cis-r4_cis-r4-kdes.yaml,PRESENT-IN-cis-r2_cis-r4_cis-r2-kdes.yaml
+Kubelet Configuration File Permissions,ABSENT-IN-cis-r2_cis-r4_cis-r4-kdes.yaml,PRESENT-IN-cis-r2_cis-r4_cis-r2-kdes.yaml
+Kubelet Configuration Permissions,ABSENT-IN-cis-r2_cis-r4_cis-r4-kdes.yaml,PRESENT-IN-cis-r2_cis-r4_cis-r2-kdes.yaml
+TLS certificates,ABSENT-IN-cis-r2_cis-r4_cis-r4-kdes.yaml,PRESENT-IN-cis-r2_cis-r4_cis-r2-kdes.yaml

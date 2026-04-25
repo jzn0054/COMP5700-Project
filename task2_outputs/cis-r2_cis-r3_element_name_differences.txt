@@ -1,0 +1,18 @@
+--rotateKubeletServerCertificate,ABSENT-IN-cis-r2_cis-r3_cis-r2-kdes.yaml,PRESENT-IN-cis-r2_cis-r3_cis-r3-kdes.yaml
+AWS CLI v1.16.156+,ABSENT-IN-cis-r2_cis-r3_cis-r2-kdes.yaml,PRESENT-IN-cis-r2_cis-r3_cis-r3-kdes.yaml
+AWS IAM Authenticator,ABSENT-IN-cis-r2_cis-r3_cis-r2-kdes.yaml,PRESENT-IN-cis-r2_cis-r3_cis-r3-kdes.yaml
+AWS KMS,ABSENT-IN-cis-r2_cis-r3_cis-r2-kdes.yaml,PRESENT-IN-cis-r2_cis-r3_cis-r3-kdes.yaml
+Kubeconfig Permissions,ABSENT-IN-cis-r2_cis-r3_cis-r2-kdes.yaml,PRESENT-IN-cis-r2_cis-r3_cis-r3-kdes.yaml
+Kubelet Configuration Permissions,ABSENT-IN-cis-r2_cis-r3_cis-r2-kdes.yaml,PRESENT-IN-cis-r2_cis-r3_cis-r3-kdes.yaml
+Kubernetes RBAC,ABSENT-IN-cis-r2_cis-r3_cis-r2-kdes.yaml,PRESENT-IN-cis-r2_cis-r3_cis-r3-kdes.yaml
+Kubernetes Secrets Encryption,ABSENT-IN-cis-r2_cis-r3_cis-r2-kdes.yaml,PRESENT-IN-cis-r2_cis-r3_cis-r3-kdes.yaml
+Public Access,ABSENT-IN-cis-r2_cis-r3_cis-r2-kdes.yaml,PRESENT-IN-cis-r2_cis-r3_cis-r3-kdes.yaml
+--rotate -KubeletServerCertificate,ABSENT-IN-cis-r2_cis-r3_cis-r3-kdes.yaml,PRESENT-IN-cis-r2_cis-r3_cis-r2-kdes.yaml
+AWS CLI v1.16.156 or greater,ABSENT-IN-cis-r2_cis-r3_cis-r3-kdes.yaml,PRESENT-IN-cis-r2_cis-r3_cis-r2-kdes.yaml
+Customer Master Keys,ABSENT-IN-cis-r2_cis-r3_cis-r3-kdes.yaml,PRESENT-IN-cis-r2_cis-r3_cis-r2-kdes.yaml
+IAM Authenticator,ABSENT-IN-cis-r2_cis-r3_cis-r3-kdes.yaml,PRESENT-IN-cis-r2_cis-r3_cis-r2-kdes.yaml
+kubeconfig File Permissions,ABSENT-IN-cis-r2_cis-r3_cis-r3-kdes.yaml,PRESENT-IN-cis-r2_cis-r3_cis-r2-kdes.yaml
+Network Policy,ABSENT-IN-cis-r2_cis-r3_cis-r3-kdes.yaml,PRESENT-IN-cis-r2_cis-r3_cis-r2-kdes.yaml
+Public Access Disabled,ABSENT-IN-cis-r2_cis-r3_cis-r3-kdes.yaml,PRESENT-IN-cis-r2_cis-r3_cis-r2-kdes.yaml
+RBAC Users,ABSENT-IN-cis-r2_cis-r3_cis-r3-kdes.yaml,PRESENT-IN-cis-r2_cis-r3_cis-r2-kdes.yaml
+TLS Certificates,ABSENT-IN-cis-r2_cis-r3_cis-r3-kdes.yaml,PRESENT-IN-cis-r2_cis-r3_cis-r2-kdes.yaml

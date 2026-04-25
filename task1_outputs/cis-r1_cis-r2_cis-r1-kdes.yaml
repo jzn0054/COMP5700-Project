@@ -1,0 +1,135 @@
+element1:
+  name: Enable audit Logs (Automated)
+  requirements:
+  - requirement 1
+  - requirement 2
+element2:
+  name: Ensure audit logs are collected and managed (Automated)
+  requirements:
+  - requirement 1
+  - requirement 2
+element3:
+  name: ClusterAdminRoleUsage
+  requirements:
+  - '{''requirement 1'': ''Automate cluster-admin role usage''}'
+  - '{''requirement 2'': ''Minimize access to secrets''}'
+  - '{''requirement 3'': ''Minimize wildcard use in Roles and ClusterRoles''}'
+  - '{''requirement 4'': ''Minimize access to create pods''}'
+  - '{''requirement 5'': ''Ensure default service accounts are not actively used''}'
+  - '{''requirement 6'': ''Ensure Service Account Tokens are only mounted where necessary''}'
+  - '{''requirement 7'': ''Avoid use of system:masters group''}'
+  - '{''requirement 8'': ''Limit use of the Bind, Impersonate and Escalate permissions
+    in the Kubernetes cluster''}'
+  - '{''requirement 9'': ''Ensure CNI plugin supports network policies.''}'
+  - '{''requirement 10'': ''Prefer using secrets as files over secrets as environment
+    variables''}'
+element4:
+  name: Minimize the admission of root containers (Automated)
+  requirements:
+  - requirement 1
+  - requirement 2
+element5:
+  name: Minimize the admission of containers with added capabilities (Manual)
+  requirements:
+  - requirement 1
+element6:
+  name: Ensure CNI plugin supports network policies. (Manual)
+  requirements:
+  - requirement 1
+element7:
+  name: Ensure that all Namespaces have Network Policies defined (Manual)
+  requirements:
+  - requirement 1
+element8:
+  name: Prefer using secrets as files over secrets as environment variables (Manual)
+  requirements:
+  - requirement 1
+element9:
+  name: Consider external secret storage (Manual)
+  requirements:
+  - requirement 1
+element10:
+  name: Create administrative boundaries between resources using namespaces (Manual)
+  requirements:
+  - requirement 1
+element11:
+  name: Apply Security Context to Your Pods and Containers (Manual)
+  requirements:
+  - requirement 1
+element12:
+  name: Ensure Image Vulnerability Scanning using Amazon ECR image scanning or a third
+    party provider (Automated)
+  requirements:
+  - requirement 1
+element13:
+  name: Minimize user access to Amazon ECR (Manual)
+  requirements:
+  - requirement 1
+element14:
+  name: Minimize cluster access to read-only for Amazon ECR (Manual)
+  requirements:
+  - requirement 1
+element15:
+  name: Minimize Container Registries to only those approved (Manual)
+  requirements:
+  - requirement 1
+element16:
+  name: Restrict Access to the Control Plane Endpoint (Automated)
+  requirements:
+  - requirement 1
+element17:
+  name: Ensure clusters are created with Private Endpoint Enabled and Public Access
+    Disabled (Automated)
+  requirements:
+  - requirement 1
+element18:
+  name: Ensure clusters are created with Private Nodes (Automated)
+  requirements:
+  - requirement 1
+element19:
+  name: Ensure Network Policy is Enabled and set as appropriate (Automated)
+  requirements:
+  - requirement 1
+element20:
+  name: Restrict Access to the Control Plane Endpoint (Manual)
+  requirements:
+  - requirement 1
+  - requirement 2
+  - requirement 3
+  - requirement 4
+  - requirement 5
+element21:
+  name: Ensure clusters are created with Private Endpoint Enabled and Public Access
+    Disabled (Manual)
+  requirements:
+  - requirement 1
+  - requirement 2
+  - requirement 3
+  - requirement 4
+  - requirement 5
+element22:
+  name: Ensure clusters are created with Private Nodes (Manual)
+  requirements:
+  - requirement 1
+  - requirement 2
+  - requirement 3
+element23:
+  name: Ensure Network Policy is Enabled and set as appropriate (Manual)
+  requirements:
+  - requirement 1
+  - requirement 2
+  - requirement 3
+element24:
+  name: Encrypt traffic to HTTPS load balancers with TLS certificates (Manual)
+  requirements:
+  - requirement 1
+  - requirement 2
+element25:
+  name: Manage Kubernetes RBAC users with AWS IAM Authenticator for Kubernetes (Manual)
+  requirements:
+  - requirement 1
+  - requirement 2
+element26:
+  name: Consider Fargate for running untrusted workloads (Manual)
+  requirements:
+  - requirement 1

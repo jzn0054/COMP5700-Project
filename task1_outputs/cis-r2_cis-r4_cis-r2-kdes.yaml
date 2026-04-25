@@ -1,0 +1,104 @@
+element1:
+  name: Audit Logs
+  requirements:
+  - requirement 1
+  - requirement 2
+element2:
+  name: kubeconfig Permissions
+  requirements:
+  - requirement 1
+  - requirement 2
+element3:
+  name: Kubelet Configuration Permissions
+  requirements:
+  - requirement 1
+  - requirement 2
+element4:
+  name: Kubelet Configuration File Permissions
+  requirements:
+  - requirement 1
+  - requirement 2
+element5:
+  name: Kubelet Configuration File Ownership
+  requirements:
+  - requirement 1
+  - requirement 2
+element6:
+  name: Anonymous Auth
+  requirements:
+  - requirement 1
+  - requirement 2
+element7:
+  name: --authorization-mode
+  requirements:
+  - requirement 1
+  - requirement 2
+element8:
+  name: Client CA File
+  requirements:
+  - requirement 1
+  - requirement 2
+element9:
+  name: --read-only-port
+  requirements:
+  - requirement 1
+  - requirement 2
+element10:
+  name: --streaming-connection-idle-timeout
+  requirements:
+  - requirement 1
+  - requirement 2
+element11:
+  name: --make-iptables-util-chains
+  requirements:
+  - requirement 1
+  - requirement 2
+element12:
+  name: --eventRecordQPS
+  requirements:
+  - requirement 1
+  - requirement 2
+element13:
+  name: --rotate-certificates
+  requirements:
+  - requirement 1
+  - requirement 2
+element14:
+  name: --rotate-KubeletServerCertificate
+  requirements:
+  - requirement 1
+element15:
+  name: unparsed_output
+  requirements:
+  - "element1:\n  name: Cluster Admin Role Usage\n  requirements:\n    - requirement\
+    \ 1: Automated\n    - requirement 2: Automated\n    - requirement 3: Automated\n\
+    \    - requirement 4: Automated\n    - requirement 5: Automated\n    - requirement\
+    \ 6: Automated\n    - requirement 7: Automated\n    - requirement 8: Automated\n\
+    \    - requirement 9: Automated\n    - requirement 10: Automated\n    - requirement\
+    \ 11: Automated\n    - requirement 12: Automated\n    - requirement 13: Automated\n\
+    \    - requirement 14: Automated\n    - requirement 15: Automated\n    - requirement\
+    \ 16: Automated\n    - requirement 17: Automated\n    - requirement 18: Automated\n\
+    \    - requirement 19: Automated\n    - requirement 20: Automated\n- element2:\n\
+    \  name: Security Considerations\n  requirements:\n    - requirement 1: Manual\n\
+    \    - requirement 2: Manual\n    - requirement 3: Manual\n    - requirement 4:\
+    \ Manual\n    - requirement 5: Manual\n    - requirement 6: Manual\n    - requirement\
+    \ 7: Manual\n    - requirement 8: Manual\n    - requirement 9: Manual\n    - requirement\
+    \ 10: Manual\n    - requirement 11: Manual\n    - requirement 12: Manual\n   \
+    \ - requirement 13: Manual\n    - requirement 14: Manual\n    - requirement 15:\
+    \ Manual\n    - requirement 16: Manual\n    - requirement 17: Manual\n    - requirement\
+    \ 18: Manual\n    - requirement 19: Manual\n    - requirement 20: Manual"
+element16:
+  name: External Secret Storage
+  requirements:
+  - '{''requirement 1'': ''Consider external secret storage''}'
+  - '{''requirement 2'': ''Manual''}'
+element17:
+  name: AmazonEKSNetworkingPolicy
+  requirements:
+  - requirement 1
+  - requirement 2
+element18:
+  name: TLS certificates
+  requirements:
+  - requirement 1
+  - requirement 2

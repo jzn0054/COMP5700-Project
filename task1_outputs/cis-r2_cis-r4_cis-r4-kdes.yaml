@@ -1,0 +1,146 @@
+element1:
+  name: unparsed_output
+  requirements:
+  - "element1:\n  name: Enable audit Logs (Automated)\n  requirements:\n    - requirement\
+    \ 1\n    - requirement 2\n\nelement2:\n  name: Ensure audit logs are collected\
+    \ and managed (Manual)\n  requirements:\n    - requirement 1\n    - requirement\
+    \ 2\n\nelement3:\n  name: Ensure kubeconfig file permissions are set to 644 or\
+    \ more restrictive (Automated)\n  requirements:\n    - requirement 1\n    - requirement\
+    \ 2\n\nelement4:\n  name: Ensure kubelet kubeconfig file ownership is set to root:root\
+    \ (Automated)\n  requirements:\n    - requirement 1\n    - requirement 2\n\nelement5:\n\
+    \  name: Ensure kubelet configuration file has permissions set to 644 or more\
+    \ restrictive (Automated)\n  requirements:\n    - requirement 1\n    - requirement\
+    \ 2\n\nelement6:\n  name: Ensure kubelet configuration file ownership is set to\
+    \ root:root (Automated)\n  requirements:\n    - requirement 1\n    - requirement\
+    \ 2\n\nelement7:\n  name: Ensure kubelet configuration file ownership is set to\
+    \ root:root (Automated)\n  requirements:\n    - requirement 1\n    - requirement\
+    \ 2\n\nelement8:\n  name: Ensure Anonymous Auth is Not Enabled (Automated)\n \
+    \ requirements:\n    - requirement 1\n    - requirement 2\n\nelement9:\n  name:\
+    \ Ensure --authorization-mode argument is not set to AlwaysAllow (Automated)\n\
+    \  requirements:\n    - requirement 1\n    - requirement 2\n\nelement10:\n  name:\
+    \ Ensure a Client CA File is Configured (Automated)\n  requirements:\n    - requirement\
+    \ 1\n    - requirement 2\n\nelement11:\n  name: Ensure the --read-only-port is\
+    \ disabled (Automated)\n  requirements:\n    - requirement 1\n    - requirement\
+    \ 2\n\nelement12:\n  name: Ensure the --streaming-connection-idle-timeout argument\
+    \ is not set to 0 (Automated)\n  requirements:\n    - requirement 1\n    - requirement\
+    \ 2\n\nelement13:\n  name: Ensure the --make -iptables -util-chains argument is\
+    \ set to true (Automated)\n  requirements"
+element2:
+  name: Cluster Admin Role Usage
+  requirements:
+  - '{''requirement 1'': ''Manual''}'
+  - '{''requirement 2'': ''Manual''}'
+  - '{''requirement 3'': ''Manual''}'
+  - '{''requirement 4'': ''Manual''}'
+  - '{''requirement 5'': ''Manual''}'
+  - '{''requirement 6'': ''Manual''}'
+  - '{''requirement 7'': ''Manual''}'
+  - '{''requirement 8'': ''Manual''}'
+  - '{''requirement 9'': ''Manual''}'
+  - '{''requirement 10'': ''Manual''}'
+  - '{''requirement 11'': ''Manual''}'
+  - '{''requirement 12'': ''Manual''}'
+  - '{''requirement 13'': ''Manual''}'
+  - '{''requirement 14'': ''Manual''}'
+  - '{''requirement 15'': ''Manual''}'
+  - '{''requirement 16'': ''Manual''}'
+  - '{''requirement 17'': ''Manual''}'
+  - '{''requirement 18'': ''Manual''}'
+  - '{''requirement 19'': ''Manual''}'
+  - '{''requirement 20'': ''Manual''}'
+  - '{''requirement 21'': ''Automated''}'
+  - '{''requirement 22'': ''Automated''}'
+  - '{''requirement 23'': ''Automated''}'
+  - '{''requirement 24'': ''Automated''}'
+  - '{''requirement 25'': ''Automated''}'
+  - '{''requirement 26'': ''Automated''}'
+  - '{''requirement 27'': ''Automated''}'
+  - '{''requirement 28'': ''Automated''}'
+  - '{''requirement 29'': ''Automated''}'
+  - '{''requirement 30'': ''Automated''}'
+  - '{''requirement 31'': ''Manual''}'
+  - '{''requirement 32'': ''Automated''}'
+  - '{''requirement 33'': ''Automated''}'
+  - '{''requirement 34'': ''Automated''}'
+  - '{''requirement 35'': ''Automated''}'
+  - '{''requirement 36'': ''Automated''}'
+  - '{''requirement 37'': ''Automated''}'
+  - '{''requirement 38'': ''Automated''}'
+  - '{''requirement 39'': ''Automated''}'
+  - '{''requirement 40'': ''Automated''}'
+  - '{''requirement 41'': ''Automated''}'
+  - '{''requirement 42'': ''Automated''}'
+  - '{''requirement 43'': ''Manual''}'
+  - '{''requirement 44'': ''Manual''}'
+  - '{''requirement 45'': ''Manual''}'
+  - '{''requirement 46'': ''Manual''}'
+  - '{''requirement 47'': ''Manual''}'
+  - '{''requirement 48'': ''Manual''}'
+  - '{''requirement 49'': ''Manual''}'
+  - '{''requirement 50'': ''Manual''}'
+  - '{''requirement 51'': ''Automated''}'
+  - '{''requirement 52'': ''Automated''}'
+  - '{''requirement 53'': ''Automated''}'
+  - '{''requirement 54'': ''Automated''}'
+  - '{''requirement 55'': None}'
+element3:
+  name: Minimize the admission of containers with allowPrivilegeEscalation (Manual)
+  requirements:
+  - requirement 1
+  - requirement 2
+element4:
+  name: Ensure CNI plugin supports network policies. (Manual)
+  requirements:
+  - requirement 1
+element5:
+  name: Ensure all Namespaces have Network Policies defined (Manual)
+  requirements:
+  - requirement 1
+element6:
+  name: Prefer using secrets as files over secrets as environment variables (Automated)
+  requirements:
+  - requirement 1
+element7:
+  name: Create administrative boundaries between resources using namespaces (Manual)
+  requirements:
+  - requirement 1
+element8:
+  name: Ensure Image Vulnerability Scanning using Amazon ECR image scanning or a third
+    party provider (Automated)
+  requirements:
+  - requirement 1
+element9:
+  name: Minimize user access to Amazon ECR (Manual)
+  requirements:
+  - requirement 1
+element10:
+  name: Minimize cluster access to read-only for Amazon ECR (Manual)
+  requirements:
+  - requirement 1
+element11:
+  name: Minimize Container Registries to only those approved (Manual)
+  requirements:
+  - requirement 1
+element12:
+  name: Ensure Network Policy is Enabled and set as appropriate (Automated)
+  requirements:
+  - requirement 1
+element13:
+  name: Encrypt traffic to HTTPS load balancers with TLS certificates (Manual)
+  requirements:
+  - requirement 1
+element14:
+  name: Manage Kubernetes RBAC users with AWS IAM Authenticator for Kubernetes or
+    Upgrade to AWS CLI v1.16.156 or greater (Manual)
+  requirements:
+  - requirement 1
+element15:
+  name: AmazonEKSNetworkingPolicy
+  requirements:
+  - requirement 1
+  - requirement 2
+element16:
+  name: HTTPS Load Balancer Encryption
+  requirements:
+  - requirement 1
+  - requirement 2

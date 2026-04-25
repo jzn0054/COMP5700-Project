@@ -1,0 +1,163 @@
+element1:
+  name: Audit Logs
+  requirements:
+  - requirement 1
+  - requirement 2
+element2:
+  name: kubeconfig Permissions
+  requirements:
+  - requirement 1
+  - requirement 2
+element3:
+  name: Kubelet Configuration Permissions
+  requirements:
+  - requirement 1
+  - requirement 2
+element4:
+  name: Kubelet Configuration File Ownership
+  requirements:
+  - requirement 1
+  - requirement 2
+element5:
+  name: Kubelet Configuration File Permissions
+  requirements:
+  - requirement 1
+  - requirement 2
+element6:
+  name: Anonymous Auth
+  requirements:
+  - requirement 1
+  - requirement 2
+element7:
+  name: --authorization-mode
+  requirements:
+  - requirement 1
+  - requirement 2
+element8:
+  name: Client CA File
+  requirements:
+  - requirement 1
+  - requirement 2
+element9:
+  name: --read-only-port
+  requirements:
+  - requirement 1
+  - requirement 2
+element10:
+  name: --streaming-connection-idle-timeout
+  requirements:
+  - requirement 1
+  - requirement 2
+element11:
+  name: --protect-kernel-defaults
+  requirements:
+  - requirement 1
+  - requirement 2
+element12:
+  name: --make-iptables-util-chains
+  requirements:
+  - requirement 1
+  - requirement 2
+element13:
+  name: --hostname-override
+  requirements:
+  - requirement 1
+  - requirement 2
+element14:
+  name: --eventRecordQPS
+  requirements:
+  - requirement 1
+  - requirement 2
+element15:
+  name: --rotate-certificates
+  requirements:
+  - requirement 1
+  - requirement 2
+element16:
+  name: Cluster Admin Role Usage
+  requirements:
+  - '{''requirement 1'': ''Automated''}'
+  - '{''requirement 2'': ''Automated''}'
+  - '{''requirement 3'': ''Automated''}'
+  - '{''requirement 4'': ''Automated''}'
+  - '{''requirement 5'': ''Automated''}'
+  - '{''requirement 6'': ''Automated''}'
+  - '{''requirement 7'': ''Automated''}'
+  - '{''requirement 8'': ''Automated''}'
+  - '{''requirement 9'': ''Automated''}'
+  - '{''requirement 10'': ''Automated''}'
+element17:
+  name: Security Measures
+  requirements:
+  - '{''requirement 1'': ''Manual''}'
+  - '{''requirement 2'': ''Manual''}'
+  - '{''requirement 3'': ''Manual''}'
+  - '{''requirement 4'': ''Manual''}'
+  - '{''requirement 5'': ''Manual''}'
+  - '{''requirement 6'': ''Manual''}'
+  - '{''requirement 7'': ''Manual''}'
+  - '{''requirement 8'': ''Manual''}'
+  - '{''requirement 9'': ''Manual''}'
+  - '{''requirement 10'': ''Manual''}'
+element18:
+  name: External Secret Storage
+  requirements:
+  - '{''requirement 1'': ''Consider external secret storage''}'
+  - '{''requirement 2'': ''Manual''}'
+element19:
+  name: Restrict Access to the Control Plane Endpoint (Manual)
+  requirements:
+  - requirement 1
+  - requirement 2
+  - requirement 3
+  - requirement 4
+  - requirement 5
+element20:
+  name: Ensure clusters are created with Private Endpoint Enabled and Public Access
+    Disabled (Manual)
+  requirements:
+  - requirement 1
+  - requirement 2
+  - requirement 3
+  - requirement 4
+  - requirement 5
+element21:
+  name: Ensure clusters are created with Private Nodes (Manual)
+  requirements:
+  - requirement 1
+  - requirement 2
+  - requirement 3
+  - requirement 4
+  - requirement 5
+element22:
+  name: Ensure Network Policy is Enabled and set as appropriate (Manual)
+  requirements:
+  - requirement 1
+  - requirement 2
+  - requirement 3
+  - requirement 4
+  - requirement 5
+element23:
+  name: Encrypt traffic to HTTPS load balancers with TLS certificates (Manual)
+  requirements:
+  - requirement 1
+  - requirement 2
+  - requirement 3
+  - requirement 4
+  - requirement 5
+element24:
+  name: Manage Kubernetes RBAC users with AWS IAM Authenticator for Kubernetes (Manual)
+  requirements:
+  - requirement 1
+  - requirement 2
+  - requirement 3
+  - requirement 4
+  - requirement 5
+element25:
+  name: Consider Fargate for running untrusted workloads (Manual)
+  requirements:
+  - requirement 1
+  - requirement 2
+  - requirement 3
+  - requirement 4
+  - requirement 5

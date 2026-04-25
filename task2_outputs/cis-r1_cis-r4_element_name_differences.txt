@@ -1,0 +1,29 @@
+ClusterAdminRoleUsage,ABSENT-IN-cis-r1_cis-r4_cis-r4-kdes.yaml,PRESENT-IN-cis-r1_cis-r4_cis-r1-kdes.yaml
+Consider Fargate for running untrusted workloads (Manual),ABSENT-IN-cis-r1_cis-r4_cis-r4-kdes.yaml,PRESENT-IN-cis-r1_cis-r4_cis-r1-kdes.yaml
+Enable audit Logs (Automated),ABSENT-IN-cis-r1_cis-r4_cis-r4-kdes.yaml,PRESENT-IN-cis-r1_cis-r4_cis-r1-kdes.yaml
+Encrypt traffic to HTTPS load balancers with TLS certificates (Manual),ABSENT-IN-cis-r1_cis-r4_cis-r4-kdes.yaml,PRESENT-IN-cis-r1_cis-r4_cis-r1-kdes.yaml
+Ensure audit logs are collected and managed (Automated),ABSENT-IN-cis-r1_cis-r4_cis-r4-kdes.yaml,PRESENT-IN-cis-r1_cis-r4_cis-r1-kdes.yaml
+Ensure clusters are created with Private Endpoint Enabled and Public Access Disabled (Manual),ABSENT-IN-cis-r1_cis-r4_cis-r4-kdes.yaml,PRESENT-IN-cis-r1_cis-r4_cis-r1-kdes.yaml
+Ensure clusters are created with Private Nodes (Manual),ABSENT-IN-cis-r1_cis-r4_cis-r4-kdes.yaml,PRESENT-IN-cis-r1_cis-r4_cis-r1-kdes.yaml
+Ensure Network Policy is Enabled and set as appropriate (Manual),ABSENT-IN-cis-r1_cis-r4_cis-r4-kdes.yaml,PRESENT-IN-cis-r1_cis-r4_cis-r1-kdes.yaml
+Manage Kubernetes RBAC users with AWS IAM Authenticator for Kubernetes (Manual),ABSENT-IN-cis-r1_cis-r4_cis-r4-kdes.yaml,PRESENT-IN-cis-r1_cis-r4_cis-r1-kdes.yaml
+Minimize the admission of containers with allowPrivilegeEscalation,ABSENT-IN-cis-r1_cis-r4_cis-r4-kdes.yaml,PRESENT-IN-cis-r1_cis-r4_cis-r1-kdes.yaml
+Restrict Access to the Control Plane Endpoint (Manual),ABSENT-IN-cis-r1_cis-r4_cis-r4-kdes.yaml,PRESENT-IN-cis-r1_cis-r4_cis-r1-kdes.yaml
+RotateKubeletServerCertificate,ABSENT-IN-cis-r1_cis-r4_cis-r4-kdes.yaml,PRESENT-IN-cis-r1_cis-r4_cis-r1-kdes.yaml
+AmazonEKSNetworkingPolicy,ABSENT-IN-cis-r1_cis-r4_cis-r1-kdes.yaml,PRESENT-IN-cis-r1_cis-r4_cis-r4-kdes.yaml
+Anonymous Auth,ABSENT-IN-cis-r1_cis-r4_cis-r1-kdes.yaml,PRESENT-IN-cis-r1_cis-r4_cis-r4-kdes.yaml
+Audit Logs,ABSENT-IN-cis-r1_cis-r4_cis-r1-kdes.yaml,PRESENT-IN-cis-r1_cis-r4_cis-r4-kdes.yaml
+Authorization Mode,ABSENT-IN-cis-r1_cis-r4_cis-r1-kdes.yaml,PRESENT-IN-cis-r1_cis-r4_cis-r4-kdes.yaml
+AWS IAM Authenticator for Kubernetes,ABSENT-IN-cis-r1_cis-r4_cis-r1-kdes.yaml,PRESENT-IN-cis-r1_cis-r4_cis-r4-kdes.yaml
+Client CA File,ABSENT-IN-cis-r1_cis-r4_cis-r1-kdes.yaml,PRESENT-IN-cis-r1_cis-r4_cis-r4-kdes.yaml
+Cluster Admin Role Usage,ABSENT-IN-cis-r1_cis-r4_cis-r1-kdes.yaml,PRESENT-IN-cis-r1_cis-r4_cis-r4-kdes.yaml
+Kubeconfig Permissions,ABSENT-IN-cis-r1_cis-r4_cis-r1-kdes.yaml,PRESENT-IN-cis-r1_cis-r4_cis-r4-kdes.yaml
+Kubelet Configuration File Ownership,ABSENT-IN-cis-r1_cis-r4_cis-r1-kdes.yaml,PRESENT-IN-cis-r1_cis-r4_cis-r4-kdes.yaml
+Kubelet Configuration File Permissions,ABSENT-IN-cis-r1_cis-r4_cis-r1-kdes.yaml,PRESENT-IN-cis-r1_cis-r4_cis-r4-kdes.yaml
+Kubelet Configuration Permissions,ABSENT-IN-cis-r1_cis-r4_cis-r1-kdes.yaml,PRESENT-IN-cis-r1_cis-r4_cis-r4-kdes.yaml
+Minimize the admission of root containers,ABSENT-IN-cis-r1_cis-r4_cis-r1-kdes.yaml,PRESENT-IN-cis-r1_cis-r4_cis-r4-kdes.yaml
+Read-Only Port,ABSENT-IN-cis-r1_cis-r4_cis-r1-kdes.yaml,PRESENT-IN-cis-r1_cis-r4_cis-r4-kdes.yaml
+Streaming Connection Idle Timeout,ABSENT-IN-cis-r1_cis-r4_cis-r1-kdes.yaml,PRESENT-IN-cis-r1_cis-r4_cis-r4-kdes.yaml
+Streaming Connection Idle Timeout - Protect,ABSENT-IN-cis-r1_cis-r4_cis-r1-kdes.yaml,PRESENT-IN-cis-r1_cis-r4_cis-r4-kdes.yaml
+Streaming Connection Idle Timeout - Protection,ABSENT-IN-cis-r1_cis-r4_cis-r1-kdes.yaml,PRESENT-IN-cis-r1_cis-r4_cis-r4-kdes.yaml
+Streaming Connection Idle Timeout - Rotation,ABSENT-IN-cis-r1_cis-r4_cis-r1-kdes.yaml,PRESENT-IN-cis-r1_cis-r4_cis-r4-kdes.yaml

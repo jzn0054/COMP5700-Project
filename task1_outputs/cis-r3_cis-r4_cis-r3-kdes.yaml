@@ -1,0 +1,126 @@
+element1:
+  name: Enable audit Logs (Automated)
+  requirements:
+  - requirement 1
+  - requirement 2
+element2:
+  name: Ensure audit logs are collected and managed (Manual)
+  requirements:
+  - requirement 1
+  - requirement 2
+element3:
+  name: Ensure kubeconfig file permissions are set to 644 or more restrictive (Automated)
+  requirements:
+  - requirement 1
+  - requirement 2
+element4:
+  name: Ensure kubelet kubeconfig file ownership is set to root:root (Automated)
+  requirements:
+  - requirement 1
+  - requirement 2
+element5:
+  name: Ensure kubelet configuration file has permissions set to 644 or more restrictive
+    (Automated)
+  requirements:
+  - requirement 1
+  - requirement 2
+element6:
+  name: Ensure kubelet configuration file ownership is set to root:root (Automated)
+  requirements:
+  - requirement 1
+  - requirement 2
+element7:
+  name: Ensure Anonymous Auth is Not Enabled (Automated)
+  requirements:
+  - requirement 1
+  - requirement 2
+element8:
+  name: Ensure --authorization-mode argument is not set to AlwaysAllow (Automated)
+  requirements:
+  - requirement 1
+  - requirement 2
+element9:
+  name: Ensure a Client CA File is Configured (Automated)
+  requirements:
+  - requirement 1
+  - requirement 2
+element10:
+  name: Ensure --read-only-port is disabled (Automated)
+  requirements:
+  - requirement 1
+  - requirement 2
+element11:
+  name: Ensure --streaming -connection -idle-timeout argument is not set to 0 (Automated)
+  requirements:
+  - requirement 1
+  - requirement 2
+element12:
+  name: Ensure --make-iptables-util-chains argument is set to true (Automated)
+  requirements:
+  - None
+element13:
+  name: Cluster Admin Role Usage
+  requirements:
+  - '{''requirement 1'': ''Automated''}'
+  - '{''requirement 2'': ''Automated''}'
+  - '{''requirement 3'': ''Automated''}'
+  - '{''requirement 4'': ''Automated''}'
+  - '{''requirement 5'': ''Automated''}'
+  - '{''requirement 6'': ''Automated''}'
+  - '{''requirement 7'': ''Automated''}'
+  - '{''requirement 8'': ''Automated''}'
+  - '{''requirement 9'': ''Automated''}'
+  - '{''requirement 10'': ''Automated''}'
+  - '{''requirement 11'': ''Automated''}'
+  - '{''requirement 12'': ''Automated''}'
+  - '{''requirement 13'': ''Automated''}'
+  - '{''requirement 14'': ''Automated''}'
+  - '{''requirement 15'': ''Automated''}'
+  - '{''requirement 16'': ''Automated''}'
+  - '{''requirement 17'': ''Automated''}'
+  - '{''requirement 18'': ''Automated''}'
+  - '{''requirement 19'': ''Automated''}'
+  - '{''requirement 20'': ''Automated''}'
+element14:
+  name: Security-Related KDEs
+  requirements:
+  - '{''requirement 1'': ''Manual''}'
+  - '{''requirement 2'': ''Manual''}'
+  - '{''requirement 3'': ''Manual''}'
+  - '{''requirement 4'': ''Manual''}'
+  - '{''requirement 5'': ''Manual''}'
+  - '{''requirement 6'': ''Manual''}'
+  - '{''requirement 7'': ''Manual''}'
+  - '{''requirement 8'': ''Manual''}'
+  - '{''requirement 9'': ''Manual''}'
+  - '{''requirement 10'': ''Manual''}'
+  - '{''requirement 11'': ''Manual''}'
+  - '{''requirement 12'': ''Manual''}'
+  - '{''requirement 13'': ''Manual''}'
+  - '{''requirement 14'': ''Manual''}'
+  - '{''requirement 15'': ''Manual''}'
+  - '{''requirement 16'': ''Manual''}'
+  - '{''requirement 17'': ''Manual''}'
+  - '{''requirement 18'': ''Manual''}'
+  - '{''requirement 19'': ''Manual''}'
+  - '{''requirement 20'': ''Manual''}'
+element15:
+  name: External Secret Storage
+  requirements:
+  - '{''requirement 1'': ''Consider external secret storage''}'
+  - '{''requirement 2'': ''Manual''}'
+element16:
+  name: AmazonEKSNetworkingPolicy
+  requirements:
+  - requirement 1
+  - requirement 2
+element17:
+  name: HTTPS Load Balancer Encryption
+  requirements:
+  - requirement 1
+  - requirement 2
+element18:
+  name: Kubernetes RBAC Users
+  requirements:
+  - requirement 1
+  - requirement 2

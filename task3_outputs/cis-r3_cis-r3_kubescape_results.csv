@@ -1,0 +1,49 @@
+FilePath,Severity,Control name,Failed resources,All Resources,Compliance score
+task3_outputs\kubescape_results.json,Medium,Prevent containers from allowing command execution,0,0,93.43545
+task3_outputs\kubescape_results.json,Medium,Roles with delete capabilities,0,0,79.58237
+task3_outputs\kubescape_results.json,High,Applications credentials in configuration files,0,0,92.028984
+task3_outputs\kubescape_results.json,Medium,Non-root containers,0,0,1.5584415
+task3_outputs\kubescape_results.json,Low,Access Kubernetes dashboard,0,0,100.0
+task3_outputs\kubescape_results.json,High,List Kubernetes secrets,0,0,77.37819
+task3_outputs\kubescape_results.json,Medium,Allow privilege escalation,0,0,26.683939
+task3_outputs\kubescape_results.json,Low,Immutable container filesystem,0,0,21.038961
+task3_outputs\kubescape_results.json,Low,Configured readiness probe,0,0,23.636364
+task3_outputs\kubescape_results.json,Medium,Mount service principal,0,0,100.0
+task3_outputs\kubescape_results.json,Medium,Ingress and Egress blocked,0,0,19.905214
+task3_outputs\kubescape_results.json,Medium,Delete Kubernetes events,0,0,93.50348
+task3_outputs\kubescape_results.json,Medium,Automatic mapping of service account,0,0,76.68308
+task3_outputs\kubescape_results.json,Medium,Administrative Roles,0,0,97.67981
+task3_outputs\kubescape_results.json,High,Host PID/IPC privileges,0,0,97.402596
+task3_outputs\kubescape_results.json,High,HostNetwork access,0,0,96.88312
+task3_outputs\kubescape_results.json,Low,SSH server running inside container,0,0,100.0
+task3_outputs\kubescape_results.json,Medium,Container hostPort,0,0,98.96104
+task3_outputs\kubescape_results.json,High,Writable hostPath mount,0,0,95.844154
+task3_outputs\kubescape_results.json,High,Insecure capabilities,0,0,97.92208
+task3_outputs\kubescape_results.json,High,HostPath mount,0,0,95.32468
+task3_outputs\kubescape_results.json,Low,Network mapping,0,0,0.0
+task3_outputs\kubescape_results.json,Medium,Access container service account,0,0,0.15384616
+task3_outputs\kubescape_results.json,Medium,Cluster internal networking,0,0,0.0
+task3_outputs\kubescape_results.json,Medium,Linux hardening,0,0,20.77922
+task3_outputs\kubescape_results.json,Medium,Configured liveness probe,0,0,22.337662
+task3_outputs\kubescape_results.json,High,Privileged container,0,0,95.32468
+task3_outputs\kubescape_results.json,High,CVE-2021-25742-nginx-ingress-snippet-annotation-vulnerability,0,0,100.0
+task3_outputs\kubescape_results.json,Low,Pods in default namespace,0,0,50.90909
+task3_outputs\kubescape_results.json,Medium,Sudo in container entrypoint,0,0,100.0
+task3_outputs\kubescape_results.json,Medium,Portforwarding privileges,0,0,96.51972
+task3_outputs\kubescape_results.json,Medium,No impersonation,0,0,97.563805
+task3_outputs\kubescape_results.json,Low,PSP enabled,0,0,100.0
+task3_outputs\kubescape_results.json,Low,Naked pods,0,0,0.0
+task3_outputs\kubescape_results.json,Medium,Container runtime socket mounted,0,0,100.0
+task3_outputs\kubescape_results.json,Low,Image pull policy on latest tag,0,0,92.20779
+task3_outputs\kubescape_results.json,Low,Label usage for resources,0,0,31.16883
+task3_outputs\kubescape_results.json,Low,K8s common labels usage,0,0,23.896105
+task3_outputs\kubescape_results.json,Medium,Images from allowed registry,0,0,0.0
+task3_outputs\kubescape_results.json,Medium,CVE-2022-24348-argocddirtraversal,0,0,100.0
+task3_outputs\kubescape_results.json,Critical,CVE-2022-39328-grafana-auth-bypass,0,0,100.0
+task3_outputs\kubescape_results.json,High,CVE-2022-47633-kyverno-signature-bypass,0,0,100.0
+task3_outputs\kubescape_results.json,Medium,Prefer using secrets as files over secrets as environment variables,0,0,96.88312
+task3_outputs\kubescape_results.json,Medium,Workload with PVC access,0,0,100.0
+task3_outputs\kubescape_results.json,Medium,Missing network policy,0,0,42.6146
+task3_outputs\kubescape_results.json,High,Anonymous access enabled,0,0,100.0
+task3_outputs\kubescape_results.json,High,Ensure CPU limits are set,0,0,18.701298
+task3_outputs\kubescape_results.json,High,Ensure memory limits are set,0,0,18.961039

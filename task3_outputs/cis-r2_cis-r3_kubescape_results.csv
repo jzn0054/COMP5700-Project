@@ -1,0 +1,5 @@
+FilePath,Severity,Control name,Failed resources,All Resources,Compliance score
+task3_outputs\kubescape_results.json,High,Applications credentials in configuration files,0,0,92.028984
+task3_outputs\kubescape_results.json,Medium,Administrative Roles,0,0,97.592995
+task3_outputs\kubescape_results.json,High,Privileged container,0,0,95.32468
+task3_outputs\kubescape_results.json,Medium,Missing network policy,0,0,42.6146

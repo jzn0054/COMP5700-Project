@@ -1,0 +1,53 @@
+--authorization-mode,ABSENT-IN-cis-r1_cis-r2_cis-r1-kdes.yaml,PRESENT-IN-cis-r1_cis-r2_cis-r2-kdes.yaml
+--eventRecordQPS,ABSENT-IN-cis-r1_cis-r2_cis-r1-kdes.yaml,PRESENT-IN-cis-r1_cis-r2_cis-r2-kdes.yaml
+--hostname-override,ABSENT-IN-cis-r1_cis-r2_cis-r1-kdes.yaml,PRESENT-IN-cis-r1_cis-r2_cis-r2-kdes.yaml
+--make-iptables-util-chains,ABSENT-IN-cis-r1_cis-r2_cis-r1-kdes.yaml,PRESENT-IN-cis-r1_cis-r2_cis-r2-kdes.yaml
+--protect-kernel-defaults,ABSENT-IN-cis-r1_cis-r2_cis-r1-kdes.yaml,PRESENT-IN-cis-r1_cis-r2_cis-r2-kdes.yaml
+--read-only-port,ABSENT-IN-cis-r1_cis-r2_cis-r1-kdes.yaml,PRESENT-IN-cis-r1_cis-r2_cis-r2-kdes.yaml
+--rotate-certificates,ABSENT-IN-cis-r1_cis-r2_cis-r1-kdes.yaml,PRESENT-IN-cis-r1_cis-r2_cis-r2-kdes.yaml
+--streaming-connection-idle-timeout,ABSENT-IN-cis-r1_cis-r2_cis-r1-kdes.yaml,PRESENT-IN-cis-r1_cis-r2_cis-r2-kdes.yaml
+Amazon ECR Access Restrictions,ABSENT-IN-cis-r1_cis-r2_cis-r1-kdes.yaml,PRESENT-IN-cis-r1_cis-r2_cis-r2-kdes.yaml
+Anonymous Auth,ABSENT-IN-cis-r1_cis-r2_cis-r1-kdes.yaml,PRESENT-IN-cis-r1_cis-r2_cis-r2-kdes.yaml
+Audit Logs,ABSENT-IN-cis-r1_cis-r2_cis-r1-kdes.yaml,PRESENT-IN-cis-r1_cis-r2_cis-r2-kdes.yaml
+AWS ECR Image Scanning,ABSENT-IN-cis-r1_cis-r2_cis-r1-kdes.yaml,PRESENT-IN-cis-r1_cis-r2_cis-r2-kdes.yaml
+Cluster Admin Role Usage,ABSENT-IN-cis-r1_cis-r2_cis-r1-kdes.yaml,PRESENT-IN-cis-r1_cis-r2_cis-r2-kdes.yaml
+Clusters are created with Private Endpoint Enabled and Public Access Disabled (Manual),ABSENT-IN-cis-r1_cis-r2_cis-r1-kdes.yaml,PRESENT-IN-cis-r1_cis-r2_cis-r2-kdes.yaml
+Clusters are created with Private Nodes (Manual),ABSENT-IN-cis-r1_cis-r2_cis-r1-kdes.yaml,PRESENT-IN-cis-r1_cis-r2_cis-r2-kdes.yaml
+CNI Plugin Support,ABSENT-IN-cis-r1_cis-r2_cis-r1-kdes.yaml,PRESENT-IN-cis-r1_cis-r2_cis-r2-kdes.yaml
+External Secret Storage,ABSENT-IN-cis-r1_cis-r2_cis-r1-kdes.yaml,PRESENT-IN-cis-r1_cis-r2_cis-r2-kdes.yaml
+Fargate for running untrusted workloads (Manual),ABSENT-IN-cis-r1_cis-r2_cis-r1-kdes.yaml,PRESENT-IN-cis-r1_cis-r2_cis-r2-kdes.yaml
+IAM Authenticator,ABSENT-IN-cis-r1_cis-r2_cis-r1-kdes.yaml,PRESENT-IN-cis-r1_cis-r2_cis-r2-kdes.yaml
+Kubeconfig Permissions,ABSENT-IN-cis-r1_cis-r2_cis-r1-kdes.yaml,PRESENT-IN-cis-r1_cis-r2_cis-r2-kdes.yaml
+Kubelet Configuration File Ownership,ABSENT-IN-cis-r1_cis-r2_cis-r1-kdes.yaml,PRESENT-IN-cis-r1_cis-r2_cis-r2-kdes.yaml
+Kubelet Configuration File Permissions,ABSENT-IN-cis-r1_cis-r2_cis-r1-kdes.yaml,PRESENT-IN-cis-r1_cis-r2_cis-r2-kdes.yaml
+Kubelet Configuration Permissions,ABSENT-IN-cis-r1_cis-r2_cis-r1-kdes.yaml,PRESENT-IN-cis-r1_cis-r2_cis-r2-kdes.yaml
+Kubernetes Secrets,ABSENT-IN-cis-r1_cis-r2_cis-r1-kdes.yaml,PRESENT-IN-cis-r1_cis-r2_cis-r2-kdes.yaml
+Network Policies,ABSENT-IN-cis-r1_cis-r2_cis-r1-kdes.yaml,PRESENT-IN-cis-r1_cis-r2_cis-r2-kdes.yaml
+Network Policy is Enabled and set as appropriate (Manual),ABSENT-IN-cis-r1_cis-r2_cis-r1-kdes.yaml,PRESENT-IN-cis-r1_cis-r2_cis-r2-kdes.yaml
+Secrets Management,ABSENT-IN-cis-r1_cis-r2_cis-r1-kdes.yaml,PRESENT-IN-cis-r1_cis-r2_cis-r2-kdes.yaml
+Traffic to HTTPS load balancers with TLS certificates (Manual),ABSENT-IN-cis-r1_cis-r2_cis-r1-kdes.yaml,PRESENT-IN-cis-r1_cis-r2_cis-r2-kdes.yaml
+Apply Security Context to Your Pods and Containers (Manual),ABSENT-IN-cis-r1_cis-r2_cis-r2-kdes.yaml,PRESENT-IN-cis-r1_cis-r2_cis-r1-kdes.yaml
+ClusterAdminRoleUsage,ABSENT-IN-cis-r1_cis-r2_cis-r2-kdes.yaml,PRESENT-IN-cis-r1_cis-r2_cis-r1-kdes.yaml
+Consider external secret storage (Manual),ABSENT-IN-cis-r1_cis-r2_cis-r2-kdes.yaml,PRESENT-IN-cis-r1_cis-r2_cis-r1-kdes.yaml
+Consider Fargate for running untrusted workloads (Manual),ABSENT-IN-cis-r1_cis-r2_cis-r2-kdes.yaml,PRESENT-IN-cis-r1_cis-r2_cis-r1-kdes.yaml
+Create administrative boundaries between resources using namespaces (Manual),ABSENT-IN-cis-r1_cis-r2_cis-r2-kdes.yaml,PRESENT-IN-cis-r1_cis-r2_cis-r1-kdes.yaml
+Enable audit Logs (Automated),ABSENT-IN-cis-r1_cis-r2_cis-r2-kdes.yaml,PRESENT-IN-cis-r1_cis-r2_cis-r1-kdes.yaml
+Encrypt traffic to HTTPS load balancers with TLS certificates (Manual),ABSENT-IN-cis-r1_cis-r2_cis-r2-kdes.yaml,PRESENT-IN-cis-r1_cis-r2_cis-r1-kdes.yaml
+Ensure audit logs are collected and managed (Automated),ABSENT-IN-cis-r1_cis-r2_cis-r2-kdes.yaml,PRESENT-IN-cis-r1_cis-r2_cis-r1-kdes.yaml
+Ensure clusters are created with Private Endpoint Enabled and Public Access Disabled (Automated),ABSENT-IN-cis-r1_cis-r2_cis-r2-kdes.yaml,PRESENT-IN-cis-r1_cis-r2_cis-r1-kdes.yaml
+Ensure clusters are created with Private Endpoint Enabled and Public Access Disabled (Manual),ABSENT-IN-cis-r1_cis-r2_cis-r2-kdes.yaml,PRESENT-IN-cis-r1_cis-r2_cis-r1-kdes.yaml
+Ensure clusters are created with Private Nodes (Automated),ABSENT-IN-cis-r1_cis-r2_cis-r2-kdes.yaml,PRESENT-IN-cis-r1_cis-r2_cis-r1-kdes.yaml
+Ensure clusters are created with Private Nodes (Manual),ABSENT-IN-cis-r1_cis-r2_cis-r2-kdes.yaml,PRESENT-IN-cis-r1_cis-r2_cis-r1-kdes.yaml
+Ensure CNI plugin supports network policies. (Manual),ABSENT-IN-cis-r1_cis-r2_cis-r2-kdes.yaml,PRESENT-IN-cis-r1_cis-r2_cis-r1-kdes.yaml
+Ensure Image Vulnerability Scanning using Amazon ECR image scanning or a third party provider (Automated),ABSENT-IN-cis-r1_cis-r2_cis-r2-kdes.yaml,PRESENT-IN-cis-r1_cis-r2_cis-r1-kdes.yaml
+Ensure Network Policy is Enabled and set as appropriate (Automated),ABSENT-IN-cis-r1_cis-r2_cis-r2-kdes.yaml,PRESENT-IN-cis-r1_cis-r2_cis-r1-kdes.yaml
+Ensure Network Policy is Enabled and set as appropriate (Manual),ABSENT-IN-cis-r1_cis-r2_cis-r2-kdes.yaml,PRESENT-IN-cis-r1_cis-r2_cis-r1-kdes.yaml
+Ensure that all Namespaces have Network Policies defined (Manual),ABSENT-IN-cis-r1_cis-r2_cis-r2-kdes.yaml,PRESENT-IN-cis-r1_cis-r2_cis-r1-kdes.yaml
+Manage Kubernetes RBAC users with AWS IAM Authenticator for Kubernetes (Manual),ABSENT-IN-cis-r1_cis-r2_cis-r2-kdes.yaml,PRESENT-IN-cis-r1_cis-r2_cis-r1-kdes.yaml
+Minimize cluster access to read-only for Amazon ECR (Manual),ABSENT-IN-cis-r1_cis-r2_cis-r2-kdes.yaml,PRESENT-IN-cis-r1_cis-r2_cis-r1-kdes.yaml
+Minimize Container Registries to only those approved (Manual),ABSENT-IN-cis-r1_cis-r2_cis-r2-kdes.yaml,PRESENT-IN-cis-r1_cis-r2_cis-r1-kdes.yaml
+Minimize the admission of containers with added capabilities (Manual),ABSENT-IN-cis-r1_cis-r2_cis-r2-kdes.yaml,PRESENT-IN-cis-r1_cis-r2_cis-r1-kdes.yaml
+Minimize the admission of root containers (Automated),ABSENT-IN-cis-r1_cis-r2_cis-r2-kdes.yaml,PRESENT-IN-cis-r1_cis-r2_cis-r1-kdes.yaml
+Minimize user access to Amazon ECR (Manual),ABSENT-IN-cis-r1_cis-r2_cis-r2-kdes.yaml,PRESENT-IN-cis-r1_cis-r2_cis-r1-kdes.yaml
+Prefer using secrets as files over secrets as environment variables (Manual),ABSENT-IN-cis-r1_cis-r2_cis-r2-kdes.yaml,PRESENT-IN-cis-r1_cis-r2_cis-r1-kdes.yaml
+Restrict Access to the Control Plane Endpoint (Automated),ABSENT-IN-cis-r1_cis-r2_cis-r2-kdes.yaml,PRESENT-IN-cis-r1_cis-r2_cis-r1-kdes.yaml
